@@ -1,0 +1,220 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+     font-family: 'Inter', sans-serif;
+        background: #d3deed; /* cor semelhante ao slate-200 */
+     }
+
+
+.container{
+    display:flex;
+     display:flex;
+    height:100vh;
+    gap:30px;
+    padding:10px;
+}
+
+#map { 
+    height: 600px; 
+    width: 100%; 
+    border-radius: 1.5rem;
+    z-index: 1;
+}
+
+/* Painel principal */
+#conteudoProvincia{
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border: 1px solid #e2e8f0;
+
+    min-height: 600px;
+    padding: 30px;
+    overflow-y: auto;
+
+    font-family: Arial, sans-serif;
+
+    /* animação quando muda */
+    animation: aparecer 0.5s ease;
+}
+
+/* animação */
+@keyframes aparecer{
+    from{
+        opacity:0;
+        transform: translateY(20px);
+    }
+    to{
+        opacity:1;
+        transform: translateY(0);
+    }
+}
+
+/* caixa da imagem */
+.imagem-box{
+    position: relative;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 16px;
+}
+
+/* imagem */
+#imagemProvincia{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+    transition: transform 0.4s ease;
+}
+
+/* efeito hover */
+.imagem-box:hover #imagemProvincia{
+    transform: scale(1.08);
+}
+
+/* nome da província */
+#nomeProvincia{
+    position:absolute;
+    bottom:10px;
+    left:15px;
+
+    background: rgba(0,0,0,0.6);
+    color:white;
+
+    padding:8px 16px;
+    border-radius:8px;
+
+    font-size:22px;
+}
+
+/* descrição */
+#descricaoProvincia{
+    color:#475569;
+    line-height:1.6;
+    margin-bottom:20px;
+}
+
+/* títulos */
+#conteudoProvincia h3{
+    margin-top:20px;
+    margin-bottom:8px;
+    color:#1e293b;
+    font-size:18px;
+}
+
+/* cultura */
+#culturaProvincia{
+    color:#475569;
+    line-height:1.6;
+}
+
+/* lista turismo em colunas */
+#turismoProvincia{
+    list-style:none;
+    padding-left:0;
+
+    display:grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colunas */
+    gap:10px;
+    margin-top:10px;
+}
+
+/* itens turismo */
+#turismoProvincia li{
+    background:#f8fafc;
+    padding:10px 12px 10px 30px;
+    border-radius:10px;
+    position:relative;
+    color:#334155;
+    font-size:14px;
+}
+
+/* ícone */
+#turismoProvincia li::before{
+    content:"📍";
+    position:absolute;
+    left:10px;
+}
+
+/* itens turismo */
+#turismoProvincia li{
+    margin-bottom:8px;
+    padding-left:28px;
+    position:relative;
+    color:#334155;
+}
+
+/* ícone antes do item */
+#turismoProvincia li::before{
+    content:"📍";
+    position:absolute;
+    left:0;
+}
+
+/* scrollbar moderna */
+#conteudoProvincia::-webkit-scrollbar{
+    width:8px;
+}
+
+#conteudoProvincia::-webkit-scrollbar-track{
+    background:#f1f5f9;
+    border-radius:10px;
+}
+
+#conteudoProvincia::-webkit-scrollbar-thumb{
+    background:#94a3b8;
+    border-radius:10px;
+}
+
+#conteudoProvincia::-webkit-scrollbar-thumb:hover{
+    background:#64748b;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer{
+    background:#0f172a;           /* cor semelhante ao slate-900 */
+    color:#94a3b8;                /* cor semelhante ao slate-400 */
+    padding:50px 20px;
+    margin-top:50px;
+    border-top: #1e293b; /* slate-800 */
+    height: 90px;
+  
+}
+
+.footer-container{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.footer-text{
+    font-size:14px;
+    margin: 0;
+    margin-top: -10px;
+}
+
+.footer-tech{
+    font-size:12px;
+    margin-top:5px;
+    opacity:0.6;
+}
